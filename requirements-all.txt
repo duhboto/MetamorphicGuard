@@ -190,7 +190,7 @@ kafka-python==2.2.15
     # via metamorphic_guard (pyproject.toml)
 lark==1.2.2
     # via vllm
-llguidance==0.7.30
+llguidance==1.4.0
     # via vllm
 llvmlite==0.44.0
     # via numba
