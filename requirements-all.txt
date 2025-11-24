@@ -460,7 +460,7 @@ rpds-py==0.28.0
     # via
     #   jsonschema
     #   referencing
-s3transfer==0.14.0
+s3transfer==0.15.0
     # via boto3
 safetensors==0.6.2
     # via transformers
