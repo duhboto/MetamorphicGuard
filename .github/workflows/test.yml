@@ -35,7 +35,7 @@ jobs:
             --cov-report=html \
             tests/
       - name: Upload coverage reports
-        uses: codecov/codecov-action@v3
+        uses: codecov/codecov-action@v5
         with:
           file: ./coverage.xml
           flags: unittests
